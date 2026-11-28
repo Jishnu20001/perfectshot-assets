@@ -1,13 +1,12 @@
 {
-  "version": "1.3.1",
-  "title": "PerfectShot Control 1.3.1",
+  "version": "1.3.2",
+  "title": "PerfectShot Control 1.3.2",
   "notes": [
-    "Waiting room and test room counts now include everyone in the voice channel, with a list of who is there",
+    "Move players between the waiting room and the test room from the app",
+    "Waiting room and test room counts include everyone in the voice channel, with a list of who is there",
     "Cards show who accepted, declined, passed or failed a request",
-    "Edit the status posts: add your own and give each its own command",
-    "A reason is required when declining or failing a test",
-    "Update pop-up like this one"
+    "Edit the status posts: add your own and give each its own command"
   ],
-  "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.3.1/PerfectShot-Control-Setup-1.3.1.exe",
-  "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.3.1/PerfectShot-Control-1.3.1.apk"
+  "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.3.2/PerfectShot-Control-Setup-1.3.2.exe",
+  "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.3.2/PerfectShot-Control-1.3.2.apk"
 }
