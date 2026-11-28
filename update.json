@@ -1,12 +1,9 @@
 {
-  "version": "1.3.0",
-  "title": "PerfectShot Control 1.3.0",
+  "version": "1.3.1",
+  "title": "Test update 1.3.1",
   "notes": [
-    "Cards now show who accepted, declined, passed or failed a request",
-    "Edit the status posts: add your own and give each its own command",
-    "Search players by game or real name, voice-room filters, book everyone in voice",
-    "A reason is required when declining or failing a test",
-    "Update pop-up like this one"
+    "This is only a test of the update pop-up",
+    "Tap Update now to see the download open, or Later to close"
   ],
   "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.3.0/PerfectShot-Control-Setup-1.3.0.exe",
   "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.3.0/PerfectShot-Control-1.3.0.apk"
