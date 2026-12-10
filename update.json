@@ -1,12 +1,13 @@
 {
-  "version": "1.3.2",
-  "title": "PerfectShot Control 1.3.2",
+  "version": "1.4.0",
+  "title": "PerfectShot Control 1.4.0",
   "notes": [
-    "Move players between the waiting room and the test room from the app",
-    "Waiting room and test room counts include everyone in the voice channel, with a list of who is there",
-    "Cards show who accepted, declined, passed or failed a request",
-    "Edit the status posts: add your own and give each its own command"
+    "Update from inside the app: tap Update now and watch the progress bar, no reinstall or website",
+    "Requests show price, payment state, the date and time asked for and the private room",
+    "Check: full request history of a person and an overview of all requests",
+    "Owner: edit room prices (BR Solo, CS 4v4, 2v2 ...) and send a mass DM to a role from the app"
   ],
-  "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.3.2/PerfectShot-Control-Setup-1.3.2.exe",
-  "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.3.2/PerfectShot-Control-1.3.2.apk"
+  "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.0/PerfectShot-Control-Setup-1.4.0.exe",
+  "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.0/PerfectShot-Control-1.4.0.apk",
+  "sha256": "39a3831ff7b5ce69e1c663db131b2b1404f469b492ddb235227fc1ba57868438"
 }
