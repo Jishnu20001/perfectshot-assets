@@ -1,11 +1,23 @@
 {
-  "version": "1.4.1",
-  "title": "PerfectShot Control 1.4.1 (test update)",
+  "version": "1.4.2",
+  "title": "PerfectShot Control 1.4.2",
   "notes": [
-    "This is a test of the in-app updater: tap Update now and watch the progress bar",
-    "If the app restarts on 1.4.1, updating from inside the app works"
+    "Settings now shows Updates: your version, 'Update available' with what is new, and a Check for updates button",
+    "A dot on Settings tells you when an update is waiting, even after pressing Later",
+    "Update from inside the app with a progress bar: no reinstall, no website"
   ],
-  "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.1/PerfectShot-Control-Setup-1.4.1.exe",
-  "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.1/PerfectShot-Control-1.4.1.apk",
-  "sha256": "d82946882230b9b82d5d6747f01bd70980e500be6909bc44056aaf342085b18d"
+  "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.2/PerfectShot-Control-Setup-1.4.2.exe",
+  "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.2/PerfectShot-Control-1.4.2.apk",
+  "sha256": "c44327d11dfe5760f37f6bcff9459033f7573c002dac6a20102bd387a087984a",
+  "generator": {
+    "version": "0.5.0",
+    "title": "DC Licence Generator 0.5.0",
+    "notes": [
+      "New Settings page with Updates: 'Update available', What is new and Check for updates",
+      "Update from inside the app with a progress bar"
+    ],
+    "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/gen-v0.5.0/DC-Licence-Generator-Setup-0.5.0.exe",
+    "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/gen-v0.5.0/DC-Licence-Generator-0.5.0.apk",
+    "sha256": "fda75b997c5d61c99360547220412440dd0c668536acc8a816c94da940c157b9"
+  }
 }
