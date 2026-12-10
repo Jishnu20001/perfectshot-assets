@@ -1,13 +1,11 @@
 {
-  "version": "1.4.0",
-  "title": "PerfectShot Control 1.4.0",
+  "version": "1.4.1",
+  "title": "PerfectShot Control 1.4.1 (test update)",
   "notes": [
-    "Update from inside the app: tap Update now and watch the progress bar, no reinstall or website",
-    "Requests show price, payment state, the date and time asked for and the private room",
-    "Check: full request history of a person and an overview of all requests",
-    "Owner: edit room prices (BR Solo, CS 4v4, 2v2 ...) and send a mass DM to a role from the app"
+    "This is a test of the in-app updater: tap Update now and watch the progress bar",
+    "If the app restarts on 1.4.1, updating from inside the app works"
   ],
-  "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.0/PerfectShot-Control-Setup-1.4.0.exe",
-  "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.0/PerfectShot-Control-1.4.0.apk",
-  "sha256": "39a3831ff7b5ce69e1c663db131b2b1404f469b492ddb235227fc1ba57868438"
+  "windows": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.1/PerfectShot-Control-Setup-1.4.1.exe",
+  "android": "https://github.com/Jishnu20001/perfectshot-assets/releases/download/v1.4.1/PerfectShot-Control-1.4.1.apk",
+  "sha256": "d82946882230b9b82d5d6747f01bd70980e500be6909bc44056aaf342085b18d"
 }
